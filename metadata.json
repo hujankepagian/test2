@@ -1,0 +1,5 @@
+{
+  "name": "Image to Text Converter",
+  "description": "An online tool to extract text from images using the Gemini API. Upload an image, and the application will convert any text within it into a selectable, copyable format.",
+  "requestFramePermissions": []
+}
